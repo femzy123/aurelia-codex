@@ -1,0 +1,2 @@
+npm warn deprecated @darkroom.engineering/tempus@0.0.46: The '@darkroom.engineering/tempus' package has been renamed to 'tempus'. Please update your dependencies: npm install tempus and visit the documentation: https://www.npmjs.com/package/tempus
+npm warn deprecated next@14.2.5: This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/security-update-2025-12-11 for more details.
